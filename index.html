@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="札幌のAIサムライ 岸本悠佑 - AIと伝統を融合させ、個人の力と挑戦を最大化する。コミュニティ構築、AI教育、コンサルティング">
+    <meta name="keywords" content="AIサムライ, 岸本悠佑, 札幌, AI, 生成AI, コミュニティ, すごいAI道場">
+
+    <!-- OGP Tags -->
+    <meta property="og:title" content="AIサムライ 岸本悠佑 | 札幌から創るAI文化">
+    <meta property="og:description" content="AIと伝統を融合させ、個人の力と挑戦を最大化する。武道二段×生成AI×コミュニティ構築">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="images/ogp.png">
+
+    <title>AIサムライ 岸本悠佑 | 札幌から創るAI文化</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+    <!-- Canvas for flame particles -->
+    <canvas id="flame-canvas"></canvas>
+
+    <!-- Navigation -->
+    <nav class="nav" id="main-nav">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-kanji">AIサムライ 岸本悠佑</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#mission">ミッション</a></li>
+                <li><a href="#achievements">実績</a></li>
+                <li><a href="#expertise">専門領域</a></li>
+                <li><a href="#background">背景</a></li>
+                <li><a href="#contact">コンタクト</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <img src="images/tsuba-icon.png" alt="鍔" class="tsuba-icon">
+            </div>
+            <h1 class="hero-title">
+                <span class="title-main">AIサムライ</span>
+                <span class="title-name">岸本悠佑</span>
+            </h1>
+            <p class="hero-subtitle">AIと伝統を融合させる、札幌のサムライ</p>
+            <div class="hero-tags">
+                <span class="tag">武道二段</span>
+                <span class="tag">生成AI</span>
+                <span class="tag">コミュニティ構築</span>
+            </div>
+            <div class="hero-profile-image">
+                <img src="images/profile.png" alt="岸本悠佑" class="profile-img">
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span class="scroll-text">SCROLL</span>
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission" id="mission">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ミッション</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="mission-content">
+                <p class="mission-statement">
+                    札幌から<br>
+                    <strong>個人の力と挑戦を最大化する</strong><br>
+                    AI文化を創る
+                </p>
+                <div class="mission-pillars">
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <img src="images/icon-community.png" alt="コミュニティ">
+                        </div>
+                        <h3 class="pillar-title">コミュニティ</h3>
+                        <p class="pillar-description">札幌すごいAI会を主宰。264名のメンバーと共に、AI挑戦者のための場を創出</p>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <img src="images/icon-education.png" alt="教育">
+                        </div>
+                        <h3 class="pillar-title">教育</h3>
+                        <p class="pillar-description">すごいAI道場を運営。19本の教材で、誰もがAIを学べるオンライン大学を構築</p>
+                    </div>
+                    <div class="pillar">
+                        <div class="pillar-icon">
+                            <img src="images/icon-event.png" alt="イベント">
+                        </div>
+                        <h3 class="pillar-title">イベント</h3>
+                        <p class="pillar-description">さっぽろすごいAIまつりを発起。200名規模の総合AIフェスを企画</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section class="achievements" id="achievements">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">実績と影響力</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-number" data-target="264">0</div>
+                    <div class="stat-label">コミュニティメンバー</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="90000">0</div>
+                    <div class="stat-label">Zenn累計PV</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="19">0</div>
+                    <div class="stat-label">教材数</div>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-number" data-target="30000">0</div>
+                    <div class="stat-label">単記事最高PV</div>
+                </div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">札幌すごいAI会 設立</h3>
+                        <p class="timeline-description">札幌を拠点にしたAI好き・AI挑戦者のコミュニティを立ち上げ。半年で十数回のイベントを開催</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">すごいAI道場 開設</h3>
+                        <p class="timeline-description">e-Learningサイトを構築。鍔バッジシステムを独自設計し、学習者のモチベーションを高める</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">北海道大学での講義</h3>
+                        <p class="timeline-description">経済学部および工学部でAI・生成AI活用の講義を実施。次世代への知識継承</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">さっぽろすごいAIまつり 発起</h3>
+                        <p class="timeline-description">200名規模の総合AIフェスを企画。産官学・地域コミュニティを巻き込むAI文化イベント</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-marker"></div>
+                    <div class="timeline-content">
+                        <h3 class="timeline-title">メディア取材</h3>
+                        <p class="timeline-description">北海道新聞からの取材を受け、地域のAI文化推進者として注目を集める</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expertise Section -->
+    <section class="expertise" id="expertise">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">専門領域</h2>
+                <div class="title-decoration"></div>
+                <p class="section-subtitle">提供できる価値</p>
+            </div>
+            <div class="expertise-grid">
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <img src="images/icon-consulting.png" alt="AIコンサルティング">
+                    </div>
+                    <h3 class="card-title">AIコンサルティング</h3>
+                    <ul class="card-list">
+                        <li>生成AI活用戦略の立案</li>
+                        <li>AI導入支援・プロジェクト推進</li>
+                        <li>社内AI文化醸成</li>
+                        <li>戦略リサーチ・市場調査</li>
+                    </ul>
+                    <p class="card-note">アクセンチュアでのコンサル経験を活かし、戦略から実行まで一気通貫でサポート</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <img src="images/icon-community2.png" alt="コミュニティ構築">
+                    </div>
+                    <h3 class="card-title">コミュニティ構築</h3>
+                    <ul class="card-list">
+                        <li>オンライン/オフラインコミュニティ設計</li>
+                        <li>Discord運営・エコシステム構築</li>
+                        <li>イベント企画・運営</li>
+                        <li>コミュニティマネジメント</li>
+                    </ul>
+                    <p class="card-note">264名規模のコミュニティを0から構築した実績。人が集まる「渦の中心」を創出</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <img src="images/icon-teaching.png" alt="教育・研修">
+                    </div>
+                    <h3 class="card-title">教育・研修</h3>
+                    <ul class="card-list">
+                        <li>AI研修プログラム開発</li>
+                        <li>企業向け講義・ワークショップ</li>
+                        <li>e-Learning教材制作</li>
+                        <li>大学・学校での講義</li>
+                    </ul>
+                    <p class="card-note">北海道大学での講義実績。NotebookLMを活用した効率的な教材作成ノウハウを保有</p>
+                </div>
+                <div class="expertise-card">
+                    <div class="card-icon">
+                        <img src="images/icon-content.png" alt="コンテンツ制作">
+                    </div>
+                    <h3 class="card-title">コンテンツ制作</h3>
+                    <ul class="card-list">
+                        <li>技術記事執筆（Zenn累計9万PV）</li>
+                        <li>プレゼン資料・スライド作成</li>
+                        <li>戦略リサーチレポート</li>
+                        <li>ドキュメント設計・構造化</li>
+                    </ul>
+                    <p class="card-note">単記事3万PVの実績。論理構成とストーリーテリングで人を動かすコンテンツを創出</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Background Section -->
+    <section class="background" id="background">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">伝統とAIの橋渡し</h2>
+                <div class="title-decoration"></div>
+                <p class="section-subtitle">ユニークなバックグラウンド</p>
+            </div>
+            <div class="background-grid">
+                <div class="background-column">
+                    <h3 class="column-title">
+                        <span class="title-icon">🗾</span>
+                        武道と伝統文化
+                    </h3>
+                    <div class="background-content">
+                        <div class="background-item">
+                            <div class="item-badge">二段</div>
+                            <div class="item-text">
+                                <h4>合気道</h4>
+                                <p>調和と流れを重視する武道</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-badge">二段</div>
+                            <div class="item-text">
+                                <h4>居合道</h4>
+                                <p>日本刀の美学と精神性</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-badge">二段</div>
+                            <div class="item-text">
+                                <h4>杖道</h4>
+                                <p>杖術の技と理合</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-badge">経験</div>
+                            <div class="item-text">
+                                <h4>極真空手</h4>
+                                <p>実戦的な打撃格闘技</p>
+                            </div>
+                        </div>
+                        <div class="background-divider"></div>
+                        <div class="background-item">
+                            <div class="item-icon">🎵</div>
+                            <div class="item-text">
+                                <h4>尺八演奏</h4>
+                                <p>和楽器の音色と表現</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-icon">🎹</div>
+                            <div class="item-text">
+                                <h4>ピアノ20年・絶対音感</h4>
+                                <p>音楽的感性と表現力</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-icon">🖌️</div>
+                            <div class="item-text">
+                                <h4>水墨画</h4>
+                                <p>墨と紙による美の追求</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="background-column">
+                    <h3 class="column-title">
+                        <span class="title-icon">💼</span>
+                        ビジネス・テクノロジー
+                    </h3>
+                    <div class="background-content">
+                        <div class="background-item">
+                            <div class="item-icon">🏢</div>
+                            <div class="item-text">
+                                <h4>アクセンチュア コンサルタント</h4>
+                                <p>戦略リサーチ・市場調査・プロジェクト推進</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-icon">🌐</div>
+                            <div class="item-text">
+                                <h4>国際的な活動</h4>
+                                <p>英検1級 / TOEIC 940 / TOEFL-iBT 96 / IELTS 7.0</p>
+                            </div>
+                        </div>
+                        <div class="background-divider"></div>
+                        <div class="background-item">
+                            <div class="item-icon">🤖</div>
+                            <div class="item-text">
+                                <h4>Claude Code / GitHub</h4>
+                                <p>AI駆動の個人開発を実践</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-icon">⚙️</div>
+                            <div class="item-text">
+                                <h4>RPA（UiPath / Automation Anywhere）</h4>
+                                <p>要件定義から保守運用まで一気通貫</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-icon">✨</div>
+                            <div class="item-text">
+                                <h4>生成AI全般</h4>
+                                <p>ChatGPT / Claude / Gemini / NotebookLM</p>
+                            </div>
+                        </div>
+                        <div class="background-item">
+                            <div class="item-icon">🎨</div>
+                            <div class="item-text">
+                                <h4>画像・音楽生成</h4>
+                                <p>nano banana / Suno / Sora</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Activity Field Section -->
+    <section class="activity" id="activity">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">活動フィールド</h2>
+                <div class="title-decoration"></div>
+                <p class="section-subtitle">札幌から世界へ</p>
+            </div>
+            <div class="activity-content">
+                <div class="activity-map">
+                    <img src="images/map-sapporo.png" alt="札幌拠点" class="map-image">
+                    <div class="map-marker">
+                        <span class="marker-icon">📍</span>
+                        <span class="marker-label">札幌</span>
+                    </div>
+                </div>
+                <div class="activity-fields">
+                    <div class="field-item">
+                        <h4 class="field-title">🏙️ 地域</h4>
+                        <p class="field-description">札幌・北海道全域でのコミュニティ活動とイベント開催</p>
+                    </div>
+                    <div class="field-item">
+                        <h4 class="field-title">🏢 企業</h4>
+                        <p class="field-description">アクセンチュア社内コミュニティ（TfLS, GenAI Institute等）での活動</p>
+                    </div>
+                    <div class="field-item">
+                        <h4 class="field-title">🎓 教育</h4>
+                        <p class="field-description">北海道大学、高校連携、オンライン教育プラットフォーム</p>
+                    </div>
+                    <div class="field-item">
+                        <h4 class="field-title">💻 オンライン</h4>
+                        <p class="field-description">Zenn、X、Discord、GitHub等での情報発信</p>
+                    </div>
+                    <div class="field-item">
+                        <h4 class="field-title">🤝 連携</h4>
+                        <p class="field-description">Deep Tech CORE Sapporo、東京学生コミュニティとの協業</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Media Section -->
+    <section class="media" id="media">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">メディア・発信</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="media-grid">
+                <div class="media-card">
+                    <div class="media-icon">
+                        <img src="images/icon-zenn.png" alt="Zenn">
+                    </div>
+                    <h3 class="media-title">Zenn</h3>
+                    <div class="media-stats">
+                        <div class="media-stat">累計 <strong>9万PV</strong></div>
+                        <div class="media-stat">単記事最高 <strong>3万PV</strong></div>
+                    </div>
+                    <p class="media-description">NotebookLMを用いた「パワポ作り革命」、Gemini/Soraなど最前線の生成AI論考を発信</p>
+                </div>
+                <div class="media-card">
+                    <div class="media-icon">
+                        <img src="images/icon-x.png" alt="X">
+                    </div>
+                    <h3 class="media-title">X（旧Twitter）</h3>
+                    <div class="media-stats">
+                        <div class="media-stat">1週間 <strong>1.1K</strong> インプレッション</div>
+                    </div>
+                    <p class="media-description">AI・コミュニティ・育児・日々の気づきをカジュアルに発信。学生コミュニティとの接点も</p>
+                </div>
+                <div class="media-card">
+                    <div class="media-icon">
+                        <img src="images/icon-discord.png" alt="Discord">
+                    </div>
+                    <h3 class="media-title">Discord</h3>
+                    <div class="media-stats">
+                        <div class="media-stat">札幌すごいAI会コミュニティ運営</div>
+                    </div>
+                    <p class="media-description">「挑戦したい人が安心して挑戦できる場」として再定義。エコシステムを構築中</p>
+                </div>
+                <div class="media-card">
+                    <div class="media-icon">
+                        <img src="images/icon-newspaper.png" alt="メディア">
+                    </div>
+                    <h3 class="media-title">メディア取材</h3>
+                    <div class="media-stats">
+                        <div class="media-stat">北海道新聞</div>
+                    </div>
+                    <p class="media-description">地域のAI文化推進者として、大手新聞社からの取材実績</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">一緒にAIで未来を創りませんか？</h2>
+                <div class="title-decoration"></div>
+            </div>
+            <div class="contact-content">
+                <p class="contact-description">
+                    仕事のご依頼、コラボレーション企画、講義・研修のご相談など<br>
+                    お気軽にお問い合わせください
+                </p>
+                <div class="contact-methods">
+                    <a href="mailto:contact@example.com" class="contact-button primary">
+                        <span class="button-icon">✉️</span>
+                        <span class="button-text">お問い合わせ</span>
+                    </a>
+                </div>
+                <div class="social-links">
+                    <a href="https://zenn.dev/" target="_blank" class="social-link" aria-label="Zenn" title="Zenn">
+                        <i class="fas fa-book"></i>
+                    </a>
+                    <a href="https://twitter.com/" target="_blank" class="social-link" aria-label="X" title="X (Twitter)">
+                        <i class="fab fa-x-twitter"></i>
+                    </a>
+                    <a href="https://discord.com/" target="_blank" class="social-link" aria-label="Discord" title="Discord">
+                        <i class="fab fa-discord"></i>
+                    </a>
+                    <a href="https://github.com/" target="_blank" class="social-link" aria-label="GitHub" title="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p class="footer-text">&copy; 2024 Yusuke Kishimoto - AIサムライ. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#hero">トップ</a>
+                    <a href="#mission">ミッション</a>
+                    <a href="#achievements">実績</a>
+                    <a href="#expertise">専門領域</a>
+                    <a href="#contact">コンタクト</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
